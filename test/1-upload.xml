@@ -1,0 +1,13 @@
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope" xmlns:mhr="urn:demo:mhr:v1">
+  <soap:Body>
+    <mhr:uploadDocumentRequest>
+      <mhr:ihi>8003600000000015</mhr:ihi>
+      <mhr:hpio>8003620000000013</mhr:hpio>
+      <mhr:hpii>8003610000000014</mhr:hpii>
+      <mhr:requestId>REQ-0001</mhr:requestId>
+      <mhr:documentType>DISCHARGE_SUMMARY</mhr:documentType>
+      <mhr:title>Test discharge summary</mhr:title>
+      <mhr:content>PENsaW5pY2FsRG9jdW1lbnQ+dGVzdDwvQ2xpbmljYWxEb2N1bWVudD4=</mhr:content>
+    </mhr:uploadDocumentRequest>
+  </soap:Body>
+</soap:Envelope>
